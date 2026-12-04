@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:35:13.119Z",
+  "generated_at": "2026-12-04T17:37:05.957Z",
   "items": {
     "problem:114": {
       "kind": "problem",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-04T05:35:09.934Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:70": {
+      "kind": "problem",
+      "id": "70",
+      "title": "Calculate Image Brightness",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/70",
+      "path": "problems/0070-calculate-image-brightness",
+      "first_solved_at": "2026-12-04T17:37:01.810Z",
+      "last_pushed_at": "2026-12-04T17:37:01.810Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
