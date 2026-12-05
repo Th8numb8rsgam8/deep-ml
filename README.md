@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 3 problems · 0 labs · 0 math · 0 intuition
+**4** solved · 4 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Calculate Image Brightness](https://www.deep-ml.com/problems/70) | easy | 2026-12-04 | [solution](problems/0070-calculate-image-brightness) |
+| [Grayscale Image Contrast Calculator](https://www.deep-ml.com/problems/82) | easy | 2026-12-05 | [solution](problems/0082-grayscale-image-contrast-calculator) |
 | [Implement 2D Average Pooling](https://www.deep-ml.com/problems/265) | easy | 2026-12-04 | [solution](problems/0265-implement-2d-average-pooling) |
 | [Implement Global Average Pooling](https://www.deep-ml.com/problems/114) | easy | 2026-12-04 | [solution](problems/0114-implement-global-average-pooling) |
 
